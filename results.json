@@ -1,0 +1,629 @@
+{
+  "synthetic": true,
+  "train_episodes": 800,
+  "ablation_episodes": 400,
+  "eval_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "eval_regimes": [
+    "spring_tide",
+    "neap_tide",
+    "turbulent_channel",
+    "heavy_biofouling",
+    "yaw_misaligned"
+  ],
+  "results": {
+    "rl_sarsa_lambda": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 27.89145197475063,
+          "energy_mwh_std": 8.441640801039167,
+          "capacity_factor": 0.3521647976609928,
+          "overload_pct_steps": 0.4195601851851851,
+          "cavitation_pct_steps": 0.028935185185185182,
+          "fatigue_proxy": 9.76164615008161,
+          "pitch_travel_deg": 422.625,
+          "mean_power_kw": 193.69063871354604,
+          "reward": 638.3610730542023,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.317344780762934,
+          "energy_mwh_std": 5.69851940191872,
+          "capacity_factor": 0.14289576743387541,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 1.935461403006156,
+          "pitch_travel_deg": 140.625,
+          "mean_power_kw": 78.59267208863147,
+          "reward": 266.05861951907343,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.458846318452544,
+          "energy_mwh_std": 7.805585916969582,
+          "capacity_factor": 0.28357129189965335,
+          "overload_pct_steps": 1.417824074074074,
+          "cavitation_pct_steps": 0.6944444444444445,
+          "fatigue_proxy": 11.478520282179275,
+          "pitch_travel_deg": 316.375,
+          "mean_power_kw": 155.96421054480933,
+          "reward": 481.9604576428778,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 19.25674244453713,
+          "energy_mwh_std": 8.3339439493118,
+          "capacity_factor": 0.2431406874310244,
+          "overload_pct_steps": 0.23148148148148145,
+          "cavitation_pct_steps": 0.014467592592592591,
+          "fatigue_proxy": 6.942678174767434,
+          "pitch_travel_deg": 112.25,
+          "mean_power_kw": 133.7273780870634,
+          "reward": 466.8956675638568,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.48626582147813,
+          "energy_mwh_std": 8.438477114777378,
+          "capacity_factor": 0.25866497249341075,
+          "overload_pct_steps": 0.6221064814814815,
+          "cavitation_pct_steps": 0.26041666666666663,
+          "fatigue_proxy": 8.413226198687148,
+          "pitch_travel_deg": 195.125,
+          "mean_power_kw": 142.2657348713759,
+          "reward": 479.9908567527613,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.282130267996273,
+        "energy_mwh_std": 9.480764230882441,
+        "capacity_factor": 0.2560875033837913,
+        "overload_pct_steps": 0.5381944444444444,
+        "cavitation_pct_steps": 0.19965277777777776,
+        "fatigue_proxy": 7.706306441744326,
+        "pitch_travel_deg": 237.4,
+        "mean_power_kw": 140.84812686108523,
+        "reward": 466.6533349065543,
+        "n_episodes": 40
+      }
+    },
+    "fixed_pitch": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 28.859092010514196,
+          "energy_mwh_std": 9.66300800008831,
+          "capacity_factor": 0.36438247488022973,
+          "overload_pct_steps": 6.69849537037037,
+          "cavitation_pct_steps": 7.146990740740741,
+          "fatigue_proxy": 32.526839842914946,
+          "pitch_travel_deg": 0.0,
+          "mean_power_kw": 200.41036118412634,
+          "reward": 313.4573199681806,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.042217928069885,
+          "energy_mwh_std": 5.621892696648488,
+          "capacity_factor": 0.13942194353623594,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 1.0563270816327437,
+          "pitch_travel_deg": 0.0,
+          "mean_power_kw": 76.68206894492975,
+          "reward": 276.0554482017472,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.89309431924377,
+          "energy_mwh_std": 8.82601601511608,
+          "capacity_factor": 0.28905422120257285,
+          "overload_pct_steps": 3.530092592592593,
+          "cavitation_pct_steps": 3.7037037037037033,
+          "fatigue_proxy": 21.404456468226343,
+          "pitch_travel_deg": 0.0,
+          "mean_power_kw": 158.97982166141503,
+          "reward": 349.8450846753596,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 18.972344018942117,
+          "energy_mwh_std": 8.679552187129177,
+          "capacity_factor": 0.2395497982189661,
+          "overload_pct_steps": 0.7957175925925927,
+          "cavitation_pct_steps": 0.7378472222222222,
+          "fatigue_proxy": 6.760940877292553,
+          "pitch_travel_deg": 0.0,
+          "mean_power_kw": 131.75238902043134,
+          "reward": 446.6900538991473,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.613764640525112,
+          "energy_mwh_std": 9.047224581049894,
+          "capacity_factor": 0.2602748060672363,
+          "overload_pct_steps": 1.5046296296296298,
+          "cavitation_pct_steps": 1.5046296296296298,
+          "fatigue_proxy": 10.211064450034243,
+          "pitch_travel_deg": 0.0,
+          "mean_power_kw": 143.15114333697994,
+          "reward": 451.41991020750515,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.476102583459017,
+        "energy_mwh_std": 10.270926343120264,
+        "capacity_factor": 0.2585366487810482,
+        "overload_pct_steps": 2.5057870370370368,
+        "cavitation_pct_steps": 2.6186342592592595,
+        "fatigue_proxy": 14.391925744020165,
+        "pitch_travel_deg": 0.0,
+        "mean_power_kw": 142.1951568295765,
+        "reward": 367.493563390388,
+        "n_episodes": 40
+      }
+    },
+    "mppt_schedule": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 28.77158459514573,
+          "energy_mwh_std": 9.604227941779222,
+          "capacity_factor": 0.36327758327204207,
+          "overload_pct_steps": 1.2152777777777777,
+          "cavitation_pct_steps": 0.3472222222222222,
+          "fatigue_proxy": 13.747890802057565,
+          "pitch_travel_deg": 141.23474178774015,
+          "mean_power_kw": 199.80267079962312,
+          "reward": 680.7302782346605,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.04058492106494,
+          "energy_mwh_std": 5.619177745401808,
+          "capacity_factor": 0.13940132476092099,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 1.0463807604597122,
+          "pitch_travel_deg": 1.012477129891833,
+          "mean_power_kw": 76.67072861850654,
+          "reward": 275.8931257710364,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.676389557789896,
+          "energy_mwh_std": 8.622183937085774,
+          "capacity_factor": 0.28631804997209465,
+          "overload_pct_steps": 1.5480324074074074,
+          "cavitation_pct_steps": 0.954861111111111,
+          "fatigue_proxy": 10.89434034995233,
+          "pitch_travel_deg": 141.55528440903146,
+          "mean_power_kw": 157.47492748465206,
+          "reward": 504.2101380622937,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 18.86829470505638,
+          "energy_mwh_std": 8.560747988805128,
+          "capacity_factor": 0.23823604425576236,
+          "overload_pct_steps": 0.07233796296296297,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 4.702905137830033,
+          "pitch_travel_deg": 55.22136997603493,
+          "mean_power_kw": 131.0298243406693,
+          "reward": 464.7886443558627,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.50315954231752,
+          "energy_mwh_std": 8.93216410192865,
+          "capacity_factor": 0.25887827704946365,
+          "overload_pct_steps": 0.31828703703703703,
+          "cavitation_pct_steps": 0.10127314814814814,
+          "fatigue_proxy": 6.4250882709214245,
+          "pitch_travel_deg": 77.25494376418717,
+          "mean_power_kw": 142.38305237720502,
+          "reward": 500.0109322890251,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.372002664274895,
+        "energy_mwh_std": 10.163121989119384,
+        "capacity_factor": 0.25722225586205677,
+        "overload_pct_steps": 0.6307870370370371,
+        "cavitation_pct_steps": 0.28067129629629634,
+        "fatigue_proxy": 7.363321064244213,
+        "pitch_travel_deg": 83.25576341337711,
+        "mean_power_kw": 141.4722407241312,
+        "reward": 485.1266237425756,
+        "n_episodes": 40
+      }
+    },
+    "greedy_oracle": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 28.37088586956831,
+          "energy_mwh_std": 8.51667414698556,
+          "capacity_factor": 0.3582182559288928,
+          "overload_pct_steps": 2.387152777777778,
+          "cavitation_pct_steps": 1.9820601851851853,
+          "fatigue_proxy": 17.040458638905573,
+          "pitch_travel_deg": 99.125,
+          "mean_power_kw": 197.02004076089102,
+          "reward": 638.0604787993828,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.318594974664673,
+          "energy_mwh_std": 5.813043145024784,
+          "capacity_factor": 0.14291155271041256,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 2.4360212320861834,
+          "pitch_travel_deg": 49.375,
+          "mean_power_kw": 78.60135399072689,
+          "reward": 277.0398743666169,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.302069316986376,
+          "energy_mwh_std": 7.772077504634895,
+          "capacity_factor": 0.28159178430538356,
+          "overload_pct_steps": 2.0688657407407405,
+          "cavitation_pct_steps": 1.7216435185185182,
+          "fatigue_proxy": 13.553122901351468,
+          "pitch_travel_deg": 99.75,
+          "mean_power_kw": 154.87548136796096,
+          "reward": 462.4071799281094,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 19.167083201205713,
+          "energy_mwh_std": 8.49774155096477,
+          "capacity_factor": 0.24200862627784991,
+          "overload_pct_steps": 0.8391203703703702,
+          "cavitation_pct_steps": 0.5497685185185185,
+          "fatigue_proxy": 9.134770379033771,
+          "pitch_travel_deg": 71.5,
+          "mean_power_kw": 133.10474445281747,
+          "reward": 454.07935011927304,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.719323951727723,
+          "energy_mwh_std": 8.753394673809794,
+          "capacity_factor": 0.2616076256531278,
+          "overload_pct_steps": 1.2297453703703702,
+          "cavitation_pct_steps": 0.9548611111111112,
+          "fatigue_proxy": 10.771877607042772,
+          "pitch_travel_deg": 80.25,
+          "mean_power_kw": 143.8841941092203,
+          "reward": 478.2851676153437,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.37559146283056,
+        "energy_mwh_std": 9.662378660085013,
+        "capacity_factor": 0.2572675689751333,
+        "overload_pct_steps": 1.3049768518518519,
+        "cavitation_pct_steps": 1.0416666666666665,
+        "fatigue_proxy": 10.587250151683953,
+        "pitch_travel_deg": 80.0,
+        "mean_power_kw": 141.49716293632332,
+        "reward": 461.9744101657451,
+        "n_episodes": 40
+      }
+    }
+  },
+  "ablations": {
+    "no_trend_feature": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 28.486804167652473,
+          "energy_mwh_std": 9.21889418416821,
+          "capacity_factor": 0.3596818708036928,
+          "overload_pct_steps": 0.33275462962962965,
+          "cavitation_pct_steps": 0.07233796296296297,
+          "fatigue_proxy": 10.573472569956257,
+          "pitch_travel_deg": 412.375,
+          "mean_power_kw": 197.82502894203105,
+          "reward": 656.9829985912855,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.209245564816097,
+          "energy_mwh_std": 5.6030976153949394,
+          "capacity_factor": 0.1415308783436376,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 1.6680795246304985,
+          "pitch_travel_deg": 94.125,
+          "mean_power_kw": 77.84198308900068,
+          "reward": 268.9361391204024,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.546266195743502,
+          "energy_mwh_std": 8.14248204428004,
+          "capacity_factor": 0.2846750782290846,
+          "overload_pct_steps": 1.3020833333333333,
+          "cavitation_pct_steps": 0.8680555555555556,
+          "fatigue_proxy": 11.729875120936722,
+          "pitch_travel_deg": 301.0,
+          "mean_power_kw": 156.57129302599657,
+          "reward": 477.4071010769376,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 18.849717397792688,
+          "energy_mwh_std": 8.15844281344533,
+          "capacity_factor": 0.23800148229536217,
+          "overload_pct_steps": 0.028935185185185182,
+          "cavitation_pct_steps": 0.028935185185185182,
+          "fatigue_proxy": 4.858447269001603,
+          "pitch_travel_deg": 301.125,
+          "mean_power_kw": 130.9008152624492,
+          "reward": 434.54461995089673,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.326321181146405,
+          "energy_mwh_std": 8.333566449350434,
+          "capacity_factor": 0.25664546945891925,
+          "overload_pct_steps": 0.26041666666666663,
+          "cavitation_pct_steps": 0.13020833333333331,
+          "fatigue_proxy": 6.622011150326006,
+          "pitch_travel_deg": 222.75,
+          "mean_power_kw": 141.15500820240558,
+          "reward": 477.849521823233,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.28367090143023,
+        "energy_mwh_std": 9.751976367382603,
+        "capacity_factor": 0.25610695582613924,
+        "overload_pct_steps": 0.38483796296296297,
+        "cavitation_pct_steps": 0.21990740740740738,
+        "fatigue_proxy": 7.090377126970218,
+        "pitch_travel_deg": 266.275,
+        "mean_power_kw": 140.8588257043766,
+        "reward": 463.14407611255103,
+        "n_episodes": 40
+      }
+    },
+    "no_fouling_yaw_features": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 28.88915550791514,
+          "energy_mwh_std": 9.242550927436588,
+          "capacity_factor": 0.36476206449387805,
+          "overload_pct_steps": 1.2876157407407405,
+          "cavitation_pct_steps": 0.31828703703703703,
+          "fatigue_proxy": 15.348804897462035,
+          "pitch_travel_deg": 537.5,
+          "mean_power_kw": 200.61913547163292,
+          "reward": 632.4638359354286,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.372926437308164,
+          "energy_mwh_std": 5.759034648208645,
+          "capacity_factor": 0.14359755602661822,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 2.4004967596461704,
+          "pitch_travel_deg": 187.375,
+          "mean_power_kw": 78.97865581464004,
+          "reward": 261.8381609327041,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 22.849552382876862,
+          "energy_mwh_std": 8.355519474075193,
+          "capacity_factor": 0.28850444927874824,
+          "overload_pct_steps": 2.3871527777777777,
+          "cavitation_pct_steps": 1.1140046296296298,
+          "fatigue_proxy": 15.035405251357961,
+          "pitch_travel_deg": 443.75,
+          "mean_power_kw": 158.67744710331152,
+          "reward": 451.08016335288585,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 19.177632578871833,
+          "energy_mwh_std": 8.464160610790572,
+          "capacity_factor": 0.24214182549080598,
+          "overload_pct_steps": 0.31828703703703703,
+          "cavitation_pct_steps": 0.13020833333333331,
+          "fatigue_proxy": 7.334168374703187,
+          "pitch_travel_deg": 357.25,
+          "mean_power_kw": 133.1780040199433,
+          "reward": 432.11899022411717,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 20.74325960641876,
+          "energy_mwh_std": 8.775413914669077,
+          "capacity_factor": 0.26190984351538843,
+          "overload_pct_steps": 0.6221064814814815,
+          "cavitation_pct_steps": 0.15914351851851852,
+          "fatigue_proxy": 9.126627379096277,
+          "pitch_travel_deg": 390.75,
+          "mean_power_kw": 144.05041393346363,
+          "reward": 463.44214991293666,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.60650530267815,
+        "energy_mwh_std": 9.980067634199074,
+        "capacity_factor": 0.26018314776108775,
+        "overload_pct_steps": 0.9230324074074074,
+        "cavitation_pct_steps": 0.3443287037037037,
+        "fatigue_proxy": 9.849100532453127,
+        "pitch_travel_deg": 383.325,
+        "mean_power_kw": 143.10073126859828,
+        "reward": 448.1886600716145,
+        "n_episodes": 40
+      }
+    },
+    "energy_only_reward": {
+      "per_regime": {
+        "spring_tide": {
+          "energy_mwh": 29.038108651161096,
+          "energy_mwh_std": 9.343626036910996,
+          "capacity_factor": 0.3666427859995088,
+          "overload_pct_steps": 8.550347222222221,
+          "cavitation_pct_steps": 7.4074074074074066,
+          "fatigue_proxy": 57.10487271726295,
+          "pitch_travel_deg": 198.5,
+          "mean_power_kw": 201.65353229972982,
+          "reward": 140.45091516544215,
+          "n_episodes": 8
+        },
+        "neap_tide": {
+          "energy_mwh": 11.431296952324123,
+          "energy_mwh_std": 5.7728918272050915,
+          "capacity_factor": 0.14433455747883994,
+          "overload_pct_steps": 0.0,
+          "cavitation_pct_steps": 0.0,
+          "fatigue_proxy": 2.9970487364666156,
+          "pitch_travel_deg": 6.0,
+          "mean_power_kw": 79.38400661336196,
+          "reward": 285.06242380810295,
+          "n_episodes": 8
+        },
+        "turbulent_channel": {
+          "energy_mwh": 23.14686844961839,
+          "energy_mwh_std": 8.472180541535412,
+          "capacity_factor": 0.2922584400204342,
+          "overload_pct_steps": 5.787037037037037,
+          "cavitation_pct_steps": 4.123263888888889,
+          "fatigue_proxy": 39.30530127938218,
+          "pitch_travel_deg": 127.25,
+          "mean_power_kw": 160.7421420112388,
+          "reward": 226.84057031909734,
+          "n_episodes": 8
+        },
+        "heavy_biofouling": {
+          "energy_mwh": 19.322609828016112,
+          "energy_mwh_std": 8.866165076967194,
+          "capacity_factor": 0.24397234631333475,
+          "overload_pct_steps": 2.2424768518518516,
+          "cavitation_pct_steps": 1.0416666666666667,
+          "fatigue_proxy": 14.732972497352709,
+          "pitch_travel_deg": 445.625,
+          "mean_power_kw": 134.1847904723341,
+          "reward": 363.58095997269527,
+          "n_episodes": 8
+        },
+        "yaw_misaligned": {
+          "energy_mwh": 21.097481419027012,
+          "energy_mwh_std": 9.157854525738921,
+          "capacity_factor": 0.266382341149331,
+          "overload_pct_steps": 5.034722222222222,
+          "cavitation_pct_steps": 2.3871527777777777,
+          "fatigue_proxy": 27.152619878463803,
+          "pitch_travel_deg": 20.75,
+          "mean_power_kw": 146.51028763213205,
+          "reward": 337.68537695990835,
+          "n_episodes": 8
+        }
+      },
+      "overall": {
+        "energy_mwh": 20.80727306002935,
+        "energy_mwh_std": 10.18135932253512,
+        "capacity_factor": 0.26271809419228975,
+        "overload_pct_steps": 4.322916666666667,
+        "cavitation_pct_steps": 2.991898148148148,
+        "fatigue_proxy": 28.258563021785655,
+        "pitch_travel_deg": 159.625,
+        "mean_power_kw": 144.49495180575934,
+        "reward": 270.7240492450493,
+        "n_episodes": 40
+      }
+    }
+  },
+  "validation_curve": [
+    [
+      1,
+      26.85374828996451
+    ],
+    [
+      50,
+      26.161968335903982
+    ],
+    [
+      100,
+      24.412223904981083
+    ],
+    [
+      150,
+      24.54558559421538
+    ],
+    [
+      200,
+      25.697231445329862
+    ],
+    [
+      250,
+      26.0112120271666
+    ],
+    [
+      300,
+      26.063987418803244
+    ],
+    [
+      350,
+      25.68900614101687
+    ],
+    [
+      400,
+      26.02959765889225
+    ],
+    [
+      450,
+      26.01690879817337
+    ],
+    [
+      500,
+      25.780416722053527
+    ],
+    [
+      550,
+      25.853334547349352
+    ],
+    [
+      600,
+      25.764381471779135
+    ],
+    [
+      650,
+      25.776343505637655
+    ],
+    [
+      700,
+      25.80810249395493
+    ],
+    [
+      750,
+      25.80810249395493
+    ],
+    [
+      800,
+      25.80810249395493
+    ]
+  ],
+  "runtime_seconds": 154.3
+}
